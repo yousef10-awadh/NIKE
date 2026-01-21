@@ -22,7 +22,7 @@ const Nav = () => {
       <Button
       lable='Login'
       btnType='button'
-      className='max-lg:hidden block bg-black'
+      className='max-lg:hidden block text-white bg-black'
       />
       <div className='max-lg:block hidden cursor-pointer'>
         <img src={hamburger} alt="hamburger" width={32} height={24} />
