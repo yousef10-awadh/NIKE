@@ -19,7 +19,7 @@ const SpecialOffer = () => {
 
       <div className="flex flex-1 flex-col">
         <h1 className="text-4xl font-palanquin font-bold ">
-          <span className="text-coral-red">Special</span> Special Offer</h1>
+          <span className="text-coral-red">Special</span>  Offer</h1>
         <p className="text-gray-500 font-palanquin text-3xl leading-8">
           Embark on a shopping journey that redefines your experience with unbeatable deals. From premier selections to incredible savings, we offer unparalleled value that sets us apart.
 
