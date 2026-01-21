@@ -21,7 +21,7 @@ const Hero = () => {
         lable='Shop Now'
         btnType='button'
         icon={arrowRight}
-        className='bg-coral-red'
+        className='bg-coral-red text-white hover:bg-coral-red/80 transition'
       />
       <div className='flex justify-start items-start flex-wrap w-full mt-20 gap-16'>
           {statistics.map((stat, index) => (
